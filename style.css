@@ -4,30 +4,30 @@
    ========================================================================== */
 
 :root {
-  /* 背景與紙張層次 */
-  --bg-page: #f6f2ea;
-  --bg-page-accent: #efe8da;
-  --bg-surface: #fffdf9;
-  --bg-surface-soft: #f9f6f0;
-  --bg-surface-muted: #f0ebe0;
+  /* 背景與紙張層次（新春喜氣紅金主題） */
+  --bg-page: #9e1b1e;
+  --bg-page-accent: #7a1114;
+  --bg-surface: #fffcf5;
+  --bg-surface-soft: #fdf6e9;
+  --bg-surface-muted: #f6e8d2;
 
   /* 文字色彩 */
-  --text-primary: #2d2924;
-  --text-secondary: #5c554b;
-  --text-muted: #7d7569;
+  --text-primary: #2d1f1b;
+  --text-secondary: #5c4338;
+  --text-muted: #7d6255;
   --text-inverse: #fffdf9;
 
-  /* 主題品牌色（松墨青） */
-  --primary: #455c4e;
-  --primary-hover: #35493d;
-  --primary-soft: #e7ede8;
-  --primary-border: #c5d2c9;
+  /* 主題品牌色（新春硃砂紅） */
+  --primary: #b81d24;
+  --primary-hover: #91141a;
+  --primary-soft: #fdecec;
+  --primary-border: #efc1c1;
 
-  /* 輔助色（赤陶褐 / 赭石金） */
-  --accent: #b3734a;
-  --accent-hover: #975c37;
-  --accent-soft: #f7ece4;
-  --accent-border: #e4c7b3;
+  /* 輔助色（富貴鎏金） */
+  --accent: #c58b2a;
+  --accent-hover: #a36f1c;
+  --accent-soft: #fdf3dc;
+  --accent-border: #e8cc8f;
 
   /* 語意狀態色 */
   --success: #3e6b52;
@@ -84,8 +84,12 @@ body {
   color: var(--text-primary);
   background-color: var(--bg-page);
   background-image:
-    radial-gradient(circle at 12% 10%, rgba(179, 115, 74, 0.06), transparent 38%),
-    radial-gradient(circle at 88% 85%, rgba(69, 92, 78, 0.07), transparent 40%);
+    radial-gradient(circle at 12% 8%, rgba(255, 212, 102, 0.24), transparent 36%),
+    radial-gradient(circle at 88% 12%, rgba(255, 196, 77, 0.2), transparent 34%),
+    radial-gradient(circle at 50% 100%, rgba(92, 10, 14, 0.55), transparent 55%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23f6ca65' stroke-opacity='0.14' stroke-width='1'%3E%3Cpath d='M32 4 L60 32 L32 60 L4 32 Z'/%3E%3Cpath d='M32 16 L48 32 L32 48 L16 32 Z'/%3E%3Ccircle cx='32' cy='32' r='3' fill='%23f6ca65' fill-opacity='0.18' stroke='none'/%3E%3C/g%3E%3C/svg%3E"),
+    linear-gradient(160deg, #b81d24 0%, #99161b 48%, #750f14 100%);
+  background-attachment: fixed;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
 }
@@ -278,9 +282,10 @@ button {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(255, 253, 249, 0.92);
+  background: rgba(255, 250, 240, 0.96);
   backdrop-filter: blur(10px);
-  border-bottom: 1px solid var(--border);
+  border-bottom: 2px solid #e0b454;
+  box-shadow: 0 4px 16px rgba(84, 10, 14, 0.18);
 }
 
 .header-inner {
@@ -1000,6 +1005,28 @@ input[type="radio"] {
 .section-header h3 i {
   color: var(--primary);
   font-size: 1.05rem;
+}
+
+/* 直接位於喜氣紅背景上的區段標題與說明文字，改為暖金白高對比 */
+.view-section > .section-block > .section-header h3,
+.tab-panel > .section-block > .section-header h3,
+.tab-panel > .section-header h3,
+.teacher-banner h2 {
+  color: #fff8e7;
+  text-shadow: 0 1px 4px rgba(74, 8, 12, 0.35);
+}
+
+.view-section > .section-block > .section-header h3 i,
+.tab-panel > .section-block > .section-header h3 i,
+.tab-panel > .section-header h3 i {
+  color: #ffd875;
+}
+
+.view-section > .section-block > .section-header .muted,
+.tab-panel > .section-block > .section-header .muted,
+.tab-panel > .section-header .muted,
+.teacher-banner .muted {
+  color: rgba(255, 243, 220, 0.88);
 }
 
 .toolbar-actions {
